@@ -42,6 +42,30 @@
     return s;
   }
 
+  // Turn bare http(s) URLs into clickable links (skip URLs already inside markdown links).
+  function linkifyBareUrls(text) {
+    return String(text ?? "").replace(/(^|[^\w"(])(https?:\/\/[^\s<>()（）]+)/g, (_, pre, url) => `${pre}[${url}](${url})`);
+  }
+
+  // Render unknown/extra H3 subsections (e.g. 编程科的「今日真题（洛谷）」) as list or paragraphs.
+  function renderExtraSections(extras) {
+    return (extras || [])
+      .map((sec) => {
+        const title = escHtml(sec.title || "");
+        const lines = String(sec.content || "")
+          .split(/\n+/)
+          .map((l) => l.trim())
+          .filter(Boolean);
+        if (!lines.length) return "";
+        const isList = lines.every((l) => /^[-*]\s+/.test(l));
+        const body = isList
+          ? `<ul class="plain-list">${lines.map((l) => `<li>${renderInline(linkifyBareUrls(l.replace(/^[-*]\s+/, "")))}</li>`).join("")}</ul>`
+          : lines.map((l) => `<p>${renderInline(linkifyBareUrls(l))}</p>`).join("");
+        return `<div class="section-block"><h3>${title}</h3>${body}</div>`;
+      })
+      .join("");
+  }
+
   function getWeekDayLabel(isoDate) {
     const d = new Date(`${isoDate}T00:00:00`);
     if (Number.isNaN(d.getTime())) return "";
@@ -307,6 +331,7 @@
 
     if (viewNum === 1) {
       return `
+        ${renderExtraSections(d.extra_sections)}
         <div class="section-block">
           <h3>编程大题</h3>
           ${(d.problem_md || "")
