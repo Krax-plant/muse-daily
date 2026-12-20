@@ -1,0 +1,644 @@
+{
+ "start_date": "2026-12-20",
+ "cycle_days": 56,
+ "days": {
+  "1": {
+   "day": 1,
+   "week": 1,
+   "theme": "输入输出与复杂度",
+   "ds408": "第1章 绪论：时间复杂度、空间复杂度",
+   "pyb": "pyB 第一题常是模拟/填空，读题+估算数据范围是保命技能",
+   "task": "3 道模拟题：回合制游戏、排队叫号、日期推演；用 1e8 次运算≈1s 估算能否暴力",
+   "template": "io",
+   "is_test": false
+  },
+  "2": {
+   "day": 2,
+   "week": 1,
+   "theme": "枚举与暴力优化",
+   "ds408": "线性表-数组：下标与遍历",
+   "pyb": "填空 A/B 常考数位枚举、范围枚举；编程题先想暴力分",
+   "task": "3 题：数位拆分、勾股数/质因数枚举、反向枚举（从答案找条件）",
+   "template": "brute",
+   "is_test": false
+  },
+  "3": {
+   "day": 3,
+   "week": 1,
+   "theme": "字符串处理",
+   "ds408": "第4章 串：存储、模式匹配概念",
+   "pyb": "回文、子串计数、字母频次、字符串构造题",
+   "task": "3 题：回文判断与构造、同构字符串、统计子串出现次数",
+   "template": "str",
+   "is_test": false
+  },
+  "4": {
+   "day": 4,
+   "week": 1,
+   "theme": "日期与时间",
+   "ds408": "无直接对应（模拟题常用）",
+   "pyb": "datetime 库 + 闰年/月天数手写模板；pyB 高频送分题",
+   "task": "2 题：两个日期间隔、遍历日期找满足条件的天数（如回文日期）",
+   "template": "date",
+   "is_test": false
+  },
+  "5": {
+   "day": 5,
+   "week": 1,
+   "theme": "排序与自定义规则",
+   "ds408": "第8章 排序：稳定性、复杂度对比",
+   "pyb": "sorted 多关键字、lambda、逆序；结构体排序思想",
+   "task": "3 题：成绩多关键字排序、区间合并、按规则重排字符串",
+   "template": "sort",
+   "is_test": false
+  },
+  "6": {
+   "day": 6,
+   "week": 1,
+   "theme": "前缀和与差分",
+   "ds408": "数组的随机访问特性",
+   "pyb": "区间和、子矩阵和、区间加减；O(n) 预处理换 O(1) 查询",
+   "task": "3 题：一维前缀和、二维前缀和、差分数组区间修改",
+   "template": "prefix",
+   "is_test": false
+  },
+  "7": {
+   "day": 7,
+   "week": 1,
+   "theme": "第1周周测",
+   "ds408": "复杂度 + 数组综合",
+   "pyb": "限时 90 分钟：2024/2025 pyB 真题 A、B 填空题 + 2 道编程题",
+   "task": "先做 2024 十五届 A 穿越时空之门、B 数字串个数；对答案后把错因写进错题本",
+   "template": "exam",
+   "is_test": true
+  },
+  "8": {
+   "day": 8,
+   "week": 2,
+   "theme": "二分查找",
+   "ds408": "第7章 查找：折半查找判定树",
+   "pyb": "有序查找、bisect_left/right、二分答案（最小化最大值）",
+   "task": "3 题：lower_bound 手写、第一个 ≥x 的位置、答案二分（切绳子/分巧克力）",
+   "template": "binary",
+   "is_test": false
+  },
+  "9": {
+   "day": 9,
+   "week": 2,
+   "theme": "双指针与滑动窗口",
+   "ds408": "数组/字符串的线性扫描",
+   "pyb": "最长不重复子串、最短覆盖、有序数组两数之和",
+   "task": "3 题：最长无重复子串、长度最小子数组、接雨水/三数之和",
+   "template": "twoptr",
+   "is_test": false
+  },
+  "10": {
+   "day": 10,
+   "week": 2,
+   "theme": "哈希表（字典/集合）",
+   "ds408": "第7章 散列表：构造、冲突处理、ASL",
+   "pyb": "频次统计、两数之和、去重、分组聚合",
+   "task": "3 题：两数之和、字母异位词分组、最长连续序列",
+   "template": "hash",
+   "is_test": false
+  },
+  "11": {
+   "day": 11,
+   "week": 2,
+   "theme": "栈与单调栈",
+   "ds408": "第3章 栈：LIFO、括号匹配、表达式求值",
+   "pyb": "括号匹配、下一个更大元素、柱状图最大矩形",
+   "task": "3 题：有效括号、每日温度（单调栈）、逆波兰表达式求值",
+   "template": "stack",
+   "is_test": false
+  },
+  "12": {
+   "day": 12,
+   "week": 2,
+   "theme": "队列与双端队列",
+   "ds408": "第3章 队列：FIFO、循环队列",
+   "pyb": "BFS 的容器、滑动窗口最值（单调队列）",
+   "task": "3 题：用 deque 实现滑动窗口最大值、队列模拟、简单 BFS 预热",
+   "template": "deque",
+   "is_test": false
+  },
+  "13": {
+   "day": 13,
+   "week": 2,
+   "theme": "排序应用与选择",
+   "ds408": "第8章 归并/快排/堆排",
+   "pyb": "归并求逆序对、第 K 大（快排/堆）",
+   "task": "3 题：逆序对计数、数组第 k 大、按频率排序",
+   "template": "sort2",
+   "is_test": false
+  },
+  "14": {
+   "day": 14,
+   "week": 2,
+   "theme": "第2周周测",
+   "ds408": "查找 + 栈队列综合",
+   "pyb": "限时 120 分钟：3 道综合题（前缀和/二分/单调栈）",
+   "task": "整理本周错题；408 选择题：栈的出栈序列、哈希 ASL 各 5 道",
+   "template": "exam",
+   "is_test": true
+  },
+  "15": {
+   "day": 15,
+   "week": 3,
+   "theme": "递归与记忆化",
+   "ds408": "第5章 树：递归定义、遍历",
+   "pyb": "递归枚举、递归改记忆化搜索、递归深度（Python 默认 1000）",
+   "task": "3 题：爬楼梯、斐波那契记忆化、递归求组合数",
+   "template": "recursion",
+   "is_test": false
+  },
+  "16": {
+   "day": 16,
+   "week": 3,
+   "theme": "DFS 枚举与剪枝",
+   "ds408": "第5/6章 树的遍历、图的遍历",
+   "pyb": "子集/排列/组合枚举、剪枝降复杂度",
+   "task": "3 题：子集枚举、全排列、N 皇后（剪枝）",
+   "template": "dfs",
+   "is_test": false
+  },
+  "17": {
+   "day": 17,
+   "week": 3,
+   "theme": "回溯与网格搜索",
+   "ds408": "图的深度优先遍历",
+   "pyb": "岛屿数量、迷宫路径、填数游戏",
+   "task": "3 题：岛屿数量、迷宫可达路径数、单词搜索",
+   "template": "dfs",
+   "is_test": false
+  },
+  "18": {
+   "day": 18,
+   "week": 3,
+   "theme": "BFS 最短路",
+   "ds408": "第6章 图的遍历：广度优先",
+   "pyb": "迷宫最短步数、多源 BFS、连通块",
+   "task": "3 题：迷宫最短路、多源 BFS（腐烂的橘子）、蛇形填数",
+   "template": "bfs",
+   "is_test": false
+  },
+  "19": {
+   "day": 19,
+   "week": 3,
+   "theme": "二叉树与堆",
+   "ds408": "第5章 二叉树：性质、遍历、存储",
+   "pyb": "前中后序、层序、BST 验证；heapq 优先队列",
+   "task": "3 题：迭代式遍历、验证二叉搜索树、最小堆合并果子",
+   "template": "tree",
+   "is_test": false
+  },
+  "20": {
+   "day": 20,
+   "week": 3,
+   "theme": "并查集",
+   "ds408": "第5/6章 树与图的应用",
+   "pyb": "连通块、朋友圈、判环；路径压缩 + 按秩合并",
+   "task": "3 题：朋友圈、岛屿数量（并查集版）、冗余连接",
+   "template": "dsu",
+   "is_test": false
+  },
+  "21": {
+   "day": 21,
+   "week": 3,
+   "theme": "第3周周测",
+   "ds408": "树与图的遍历",
+   "pyb": "限时 120 分钟：DFS/BFS 各 2 题 + 408 选择题 10 道",
+   "task": "复盘 DFS/BFS 模板；把“何时用 DFS、何时用 BFS”写成一句话",
+   "template": "exam",
+   "is_test": true
+  },
+  "22": {
+   "day": 22,
+   "week": 4,
+   "theme": "贪心算法",
+   "ds408": "第8章 排序思想、第6章 最小生成树（贪心）",
+   "pyb": "区间调度、找零、加油、田忌赛马；排序 + 贪心选择",
+   "task": "3 题：区间选点/最大不相交区间、分发饼干、货仓选址",
+   "template": "greedy",
+   "is_test": false
+  },
+  "23": {
+   "day": 23,
+   "week": 4,
+   "theme": "堆与优先队列",
+   "ds408": "第5章 堆的性质与调整、第8章 堆排序",
+   "pyb": "Top-K、合并 K 个有序表、数据流中位数",
+   "task": "3 题：数组第 k 大、合并 K 个有序表、前 K 个高频元素",
+   "template": "heap",
+   "is_test": false
+  },
+  "24": {
+   "day": 24,
+   "week": 4,
+   "theme": "图的存储与遍历",
+   "ds408": "第6章 图：邻接矩阵/邻接表、DFS/BFS",
+   "pyb": "建图、连通分量、二分图判定、度统计",
+   "task": "3 题：有向图可达性、二分图判定、统计连通块大小",
+   "template": "graph",
+   "is_test": false
+  },
+  "25": {
+   "day": 25,
+   "week": 4,
+   "theme": "拓扑排序",
+   "ds408": "第6章 AOV 网、拓扑序列",
+   "pyb": "Kahn 算法 + 判环；课程表、任务调度",
+   "task": "2 题：课程表（判环）、输出字典序最小的拓扑序（堆优化）",
+   "template": "topo",
+   "is_test": false
+  },
+  "26": {
+   "day": 26,
+   "week": 4,
+   "theme": "Dijkstra 最短路",
+   "ds408": "第6章 最短路径",
+   "pyb": "堆优化 Dijkstra（非负权）；单源最短路模板",
+   "task": "2 题：单源最短路模板、城市间最短时间（多源/多次查询）",
+   "template": "dijkstra",
+   "is_test": false
+  },
+  "27": {
+   "day": 27,
+   "week": 4,
+   "theme": "最小生成树",
+   "ds408": "第6章 最小生成树（Prim/Kruskal）",
+   "pyb": "Kruskal + 并查集；Prim 了解",
+   "task": "2 题：最小生成树模板（Kruskal）、裸 Prim 对比；了解 Floyd 三重循环",
+   "template": "mst",
+   "is_test": false
+  },
+  "28": {
+   "day": 28,
+   "week": 4,
+   "theme": "第4周周测",
+   "ds408": "图论综合",
+   "pyb": "限时 120 分钟：图论 2–3 题 + 并查集复习",
+   "task": "重写 Dijkstra、Kruskal、拓扑排序模板各 1 遍（不看答案）",
+   "template": "exam",
+   "is_test": true
+  },
+  "29": {
+   "day": 29,
+   "week": 5,
+   "theme": "gcd 与 lcm",
+   "ds408": "数学基础（数论）",
+   "pyb": "最大公约数、最小公倍数、扩展欧几里得入门",
+   "task": "3 题：gcd 与 lcm、同余方程入门、线性同余求最小解",
+   "template": "math",
+   "is_test": false
+  },
+  "30": {
+   "day": 30,
+   "week": 5,
+   "theme": "质数与筛法",
+   "ds408": "数学基础（数论）",
+   "pyb": "试除法判素数、埃氏筛、线性筛、质因数分解",
+   "task": "3 题：计数质数、区间内质数个数（筛）、分解质因数",
+   "template": "sieve",
+   "is_test": false
+  },
+  "31": {
+   "day": 31,
+   "week": 5,
+   "theme": "快速幂与取模",
+   "ds408": "数学基础（数论）",
+   "pyb": "快速幂模板、取模运算性质、费马小定理/逆元入门",
+   "task": "3 题：计算 a^b mod p、斐波那契第 n 项（矩阵快速幂了解）、组合数取模",
+   "template": "powmod",
+   "is_test": false
+  },
+  "32": {
+   "day": 32,
+   "week": 5,
+   "theme": "排列组合",
+   "ds408": "数学基础（组合数学）",
+   "pyb": "nPr/nCr、组合数递推、二项式定理、卡特兰数了解",
+   "task": "3 题：组合数计算、走方格路径数、括号序计数（卡特兰）",
+   "template": "comb",
+   "is_test": false
+  },
+  "33": {
+   "day": 33,
+   "week": 5,
+   "theme": "容斥与鸽巢",
+   "ds408": "数学基础（组合数学）",
+   "pyb": "容斥原理、鸽巢原理、反面考虑",
+   "task": "2 题：1~n 中能被 a 或 b 整除的数的个数、至少与至多问题",
+   "template": "ie",
+   "is_test": false
+  },
+  "34": {
+   "day": 34,
+   "week": 5,
+   "theme": "位运算",
+   "ds408": "计算机基础：进制转换、补码",
+   "pyb": "异或性质（消消乐）、lowbit、子集枚举、前缀异或",
+   "task": "3 题：数组中只出现一次的两个数、统计二进制 1 的个数、2025 十六届“异或和”思路复现",
+   "template": "bit",
+   "is_test": false
+  },
+  "35": {
+   "day": 35,
+   "week": 5,
+   "theme": "第5周周测",
+   "ds408": "数论 + 位运算",
+   "pyb": "限时 120 分钟：2024 B 数字串个数、2025 异或和等真题 + 2 道小题",
+   "task": "整理数论模板；把“会暴力拿部分分”的写法也保留",
+   "template": "exam",
+   "is_test": true
+  },
+  "36": {
+   "day": 36,
+   "week": 6,
+   "theme": "DP 入门（状态与转移）",
+   "ds408": "408 不考但 pyB 核心",
+   "pyb": "定义状态、转移方程、初始化、遍历顺序四要素",
+   "task": "3 题：爬楼梯、打家劫舍、最小花费爬楼梯",
+   "template": "dp",
+   "is_test": false
+  },
+  "37": {
+   "day": 37,
+   "week": 6,
+   "theme": "线性 DP",
+   "ds408": "—",
+   "pyb": "LIS、LCS、最大子段和、数字三角形",
+   "task": "3 题：最长递增子序列、最长公共子序列、最大子数组和",
+   "template": "dp",
+   "is_test": false
+  },
+  "38": {
+   "day": 38,
+   "week": 6,
+   "theme": "0-1 背包与完全背包",
+   "ds408": "—",
+   "pyb": "一维滚动数组；容量倒序 vs 正序",
+   "task": "3 题：0-1 背包模板、完全背包模板、分割等和子集",
+   "template": "knapsack",
+   "is_test": false
+  },
+  "39": {
+   "day": 39,
+   "week": 6,
+   "theme": "多重背包与分组背包",
+   "ds408": "—",
+   "pyb": "二进制拆分优化、分组背包",
+   "task": "2 题：多重背包（二进制拆分）、分组背包（选一门课）",
+   "template": "knapsack",
+   "is_test": false
+  },
+  "40": {
+   "day": 40,
+   "week": 6,
+   "theme": "区间 DP 与状压 DP 入门",
+   "ds408": "—",
+   "pyb": "石子合并、最长回文子序列；状压枚举子集",
+   "task": "2 题：石子合并、旅行商问题（状压 DP）或开关灯问题",
+   "template": "intervaldp",
+   "is_test": false
+  },
+  "41": {
+   "day": 41,
+   "week": 6,
+   "theme": "树形 DP 与记忆化搜索",
+   "ds408": "树的结构与遍历",
+   "pyb": "树的直径、最大独立集、滑雪（记忆化）",
+   "task": "2 题：打家劫舍 III（树形 DP）、滑雪（DFS+记忆化）",
+   "template": "dp",
+   "is_test": false
+  },
+  "42": {
+   "day": 42,
+   "week": 6,
+   "theme": "第6周周测",
+   "ds408": "DP 综合",
+   "pyb": "限时 150 分钟：0-1 背包 / 线性 DP / 区间 DP 各 1 题",
+   "task": "把 DP 题按“状态定义”分类抄进错题本；重写背包一维模板",
+   "template": "exam",
+   "is_test": true
+  },
+  "43": {
+   "day": 43,
+   "week": 7,
+   "theme": "字符串匹配入门",
+   "ds408": "第4章 串：朴素匹配、KMP 的概念与 next 数组",
+   "pyb": "朴素匹配会写；KMP 会套模板（省赛出现少，了解级）",
+   "task": "2 题：朴素子串查找、KMP 模板题（如 28. 找出字符串中第一个匹配项的下标）",
+   "template": "str",
+   "is_test": false
+  },
+  "44": {
+   "day": 44,
+   "week": 7,
+   "theme": "字符串哈希",
+   "ds408": "第4章 串：哈希思想",
+   "pyb": "滚动哈希判重、最长重复子串、回文哈希",
+   "task": "2 题：子串哈希判重、最长重复子串（二分+哈希）",
+   "template": "hashstr",
+   "is_test": false
+  },
+  "45": {
+   "day": 45,
+   "week": 7,
+   "theme": "树状数组",
+   "ds408": "第7章 查找、第8章 排序",
+   "pyb": "单点修改 + 前缀和查询；逆序对计数；树状数组求第 k 小（了解）",
+   "task": "2 题：树状数组模板、逆序对计数（对比归并写法）",
+   "template": "bitfy",
+   "is_test": false
+  },
+  "46": {
+   "day": 46,
+   "week": 7,
+   "theme": "线段树入门",
+   "ds408": "第5章 树、第7章 查找",
+   "pyb": "区间最值/区间和；懒标记了解（省赛少考）",
+   "task": "1 题：线段树单点修改+区间求和模板；能读懂即可",
+   "template": "segtree",
+   "is_test": false
+  },
+  "47": {
+   "day": 47,
+   "week": 7,
+   "theme": "单调栈/单调队列复习",
+   "ds408": "栈与队列的应用",
+   "pyb": "滑动窗口最值、柱状图最大矩形、接雨水",
+   "task": "3 题：滑动窗口最大值、柱状图最大矩形、接雨水（单调栈）",
+   "template": "stack",
+   "is_test": false
+  },
+  "48": {
+   "day": 48,
+   "week": 7,
+   "theme": "排序全家桶与复杂度总结",
+   "ds408": "第8章 各种排序的复杂度/稳定性/适用场景",
+   "pyb": "408 排序对比表必须默写；pyB 主要用 sorted 但要知道原理",
+   "task": "1 张表：插入/希尔/冒泡/快排/堆排/归并/基数的时间、空间、稳定性；各写 1 遍快排和归并",
+   "template": "sort2",
+   "is_test": false
+  },
+  "49": {
+   "day": 49,
+   "week": 7,
+   "theme": "第7周周测",
+   "ds408": "串 + 树状数组 + 排序",
+   "pyb": "限时 120 分钟：2023/2024 pyB 编程题精选 3 题",
+   "task": "默写：BFS、并查集、前缀和、0-1 背包、二分答案、树状数组模板",
+   "template": "exam",
+   "is_test": true
+  },
+  "50": {
+   "day": 50,
+   "week": 8,
+   "theme": "真题套卷（一）",
+   "ds408": "全卷综合",
+   "pyb": "限时 4 小时做 2024 十五届 python B 组省赛",
+   "task": "先拿稳填空和会做的编程题；不会的写暴力拿部分分；记录每题耗时",
+   "template": "exam",
+   "is_test": true
+  },
+  "51": {
+   "day": 51,
+   "week": 8,
+   "theme": "套卷（一）复盘",
+   "ds408": "—",
+   "pyb": "逐题归类考点，补缺模板",
+   "task": "把 2024 卷每道题对应到本计划的 Day 编号；错题重做 1 遍",
+   "template": "exam",
+   "is_test": true
+  },
+  "52": {
+   "day": 52,
+   "week": 8,
+   "theme": "真题套卷（二）",
+   "ds408": "全卷综合",
+   "pyb": "限时 4 小时做 2025 十六届 python B 组省赛",
+   "task": "重点练输入输出与边界；填空做完手算验证",
+   "template": "exam",
+   "is_test": true
+  },
+  "53": {
+   "day": 53,
+   "week": 8,
+   "theme": "套卷（二）复盘",
+   "ds408": "—",
+   "pyb": "逐题归类考点，二刷错题",
+   "task": "重写卷中所有“看了解析才会”的模板；记录时间分配问题",
+   "template": "exam",
+   "is_test": true
+  },
+  "54": {
+   "day": 54,
+   "week": 8,
+   "theme": "真题套卷（三）",
+   "ds408": "全卷综合",
+   "pyb": "限时 4 小时做 2026 十七届 python B 组省赛",
+   "task": "按“先易后难、先填空后编程”的考场顺序完成",
+   "template": "exam",
+   "is_test": true
+  },
+  "55": {
+   "day": 55,
+   "week": 8,
+   "theme": "套卷（三）复盘",
+   "ds408": "—",
+   "pyb": "高频模板默写 + 错题本整理",
+   "task": "闭卷默写：BFS/DFS、DSU、前缀和、二分答案、背包、拓扑、Dijkstra",
+   "template": "exam",
+   "is_test": true
+  },
+  "56": {
+   "day": 56,
+   "week": 8,
+   "theme": "阶段总复盘",
+   "ds408": "408 数据结构选择题收口",
+   "pyb": "30 道 408 数据结构选择题 + 全年错题归档",
+   "task": "错题本按“知识点/错因”整理；写下第二轮计划（国赛/提高：图论、DP、线段树）",
+   "template": "exam",
+   "is_test": true
+  }
+ },
+ "templates": {
+  "io": {
+   "name": "快读与复杂度",
+   "code": "import sys\ninput = sys.stdin.readline\ndata = sys.stdin.read().split()  # 一次性读完，适合大数据\n# 估算：Python 每秒约 1e6~1e7 次简单循环，n>1e7 时优先想 O(n) 或数学做法"
+  },
+  "brute": {
+   "name": "枚举 + 数位拆分",
+   "code": "ans = 0\nfor x in range(1, n + 1):\n    t, s = x, 0\n    while t:\n        s += t % 10\n        t //= 10\n    if ok(s):\n        ans += 1\nprint(ans)"
+  },
+  "prefix": {
+   "name": "一维/二维前缀和与差分",
+   "code": "pre = [0] * (n + 1)\nfor i, v in enumerate(a, 1):\n    pre[i] = pre[i - 1] + v\ndef qsum(l, r):  # 闭区间 [l, r]\n    return pre[r] - pre[l - 1]\n# 差分：区间 [l, r] 加 x\ndiff[l] += x; diff[r + 1] -= x"
+  },
+  "binary": {
+   "name": "二分答案（最小化最大值）",
+   "code": "def check(mid):\n    ...  # 判断 mid 是否可行\ndef solve(lo, hi):\n    while lo < hi:\n        mid = (lo + hi) // 2\n        if check(mid):\n            hi = mid\n        else:\n            lo = mid + 1\n    return lo\n# 有序数组：bisect_left / bisect_right"
+  },
+  "stack": {
+   "name": "单调栈（下一个更大元素）",
+   "code": "st = []  # 存下标\nfor i, x in enumerate(nums):\n    while st and nums[st[-1]] < x:   # 递减栈\n        j = st.pop()\n        res[j] = x\n    st.append(i)"
+  },
+  "deque": {
+   "name": "单调队列（滑动窗口最值）",
+   "code": "from collections import deque\nq = deque()  # 存下标，值单调递减\nfor i, x in enumerate(a):\n    while q and a[q[-1]] <= x:\n        q.pop()\n    q.append(i)\n    if q[0] <= i - k:\n        q.popleft()\n    if i >= k - 1:\n        ans.append(a[q[0]])"
+  },
+  "dsu": {
+   "name": "并查集（路径压缩 + 按秩合并）",
+   "code": "parent = list(range(n + 1))\nsize = [1] * (n + 1)\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\ndef union(a, b):\n    ra, rb = find(a), find(b)\n    if ra == rb: return False\n    if size[ra] < size[rb]: ra, rb = rb, ra\n    parent[rb] = ra; size[ra] += size[rb]\n    return True"
+  },
+  "bfs": {
+   "name": "BFS 最短路（网格）",
+   "code": "from collections import deque\nd = [[-1] * m for _ in range(n)]\ndq = deque([(sx, sy)]); d[sx][sy] = 0\nwhile dq:\n    x, y = dq.popleft()\n    for dx, dy in ((1,0),(-1,0),(0,1),(0,-1)):\n        nx, ny = x + dx, y + dy\n        if 0 <= nx < n and 0 <= ny < m and d[nx][ny] == -1 and grid[nx][ny] != '#':\n            d[nx][ny] = d[x][y] + 1\n            dq.append((nx, ny))"
+  },
+  "dfs": {
+   "name": "DFS 回溯（排列为例）",
+   "code": "def dfs(path, used):\n    if len(path) == n:\n        ans.append(path[:]); return\n    for i in range(n):\n        if not used[i] and ok(path, i):\n            used[i] = True; path.append(a[i])\n            dfs(path, used)\n            path.pop(); used[i] = False"
+  },
+  "heap": {
+   "name": "堆 / Top-K",
+   "code": "import heapq\nh = []\nfor x in a:\n    heapq.heappush(h, x)\n    if len(h) > k:\n        heapq.heappop(h)      # 小根堆保留最大的 k 个\n# 最大堆存负数：-x；nlargest(k, a) 也可用"
+  },
+  "topo": {
+   "name": "拓扑排序（Kahn）",
+   "code": "from collections import deque\ndeg = [0] * n; g = [[] for _ in range(n)]\nfor u, v in edges:\n    g[u].append(v); deg[v] += 1\nq = deque(i for i in range(n) if deg[i] == 0)\norder = []\nwhile q:\n    u = q.popleft(); order.append(u)\n    for v in g[u]:\n        deg[v] -= 1\n        if deg[v] == 0: q.append(v)\n# len(order) < n 说明有环"
+  },
+  "dijkstra": {
+   "name": "Dijkstra（堆优化）",
+   "code": "import heapq\nINF = 10**18\ndist = [INF] * n; dist[s] = 0\npq = [(0, s)]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]: continue\n    for v, w in g[u]:\n        nd = d + w\n        if nd < dist[v]:\n            dist[v] = nd; heapq.heappush(pq, (nd, v))"
+  },
+  "mst": {
+   "name": "Kruskal 最小生成树",
+   "code": "edges.sort(key=lambda e: e[2])  # (u, v, w)\nans, cnt = 0, 0\nfor u, v, w in edges:\n    if union(u, v):\n        ans += w; cnt += 1\n        if cnt == n - 1: break\n# cnt < n - 1 说明图不连通"
+  },
+  "knapsack": {
+   "name": "0-1 背包 / 完全背包（一维）",
+   "code": "# 0-1 背包：容量倒序\nfor w, v in items:\n    for j in range(W, w - 1, -1):\n        dp[j] = max(dp[j], dp[j - w] + v)\n# 完全背包：容量正序\nfor w, v in items:\n    for j in range(w, W + 1):\n        dp[j] = max(dp[j], dp[j - w] + v)"
+  },
+  "powmod": {
+   "name": "快速幂 / 埃氏筛",
+   "code": "def qpow(a, b, p):\n    r = 1\n    while b:\n        if b & 1: r = r * a % p\n        a = a * a % p; b >>= 1\n    return r\n# 埃氏筛\nis_p = [True] * (N + 1); is_p[0] = is_p[1] = False\nfor i in range(2, int(N ** 0.5) + 1):\n    if is_p[i]:\n        is_p[i*i::i] = [False] * len(is_p[i*i::i])"
+  },
+  "intervaldp": {
+   "name": "区间 DP（石子合并）",
+   "code": "# dp[l][r]：合并区间 [l, r] 的最小代价\nfor length in range(2, n + 1):\n    for l in range(n - length + 1):\n        r = l + length - 1\n        dp[l][r] = INF\n        for k in range(l, r):\n            dp[l][r] = min(dp[l][r], dp[l][k] + dp[k + 1][r] + s[r + 1] - s[l])"
+  },
+  "str": {
+   "name": "字符串常用操作",
+   "code": "s[::-1]                 # 反转\ns.count('ab')            # 子串出现次数（不重叠）\nfrom collections import Counter\nCounter(s)               # 字符频次\nord('a'), chr(97)        # 字符 <-> 码点\n''.join(sorted(s))       # 同构词 / 字母异位词归一化"
+  },
+  "sort": {
+   "name": "多关键字排序",
+   "code": "a.sort(key=lambda x: (-x[0], x[1]))   # 第一降序、第二升序\n# 归并排序求逆序对：merge 时右边先取则 ans += mid - i + 1"
+  },
+  "date": {
+   "name": "日期处理",
+   "code": "from datetime import date, timedelta\nd = date(2024, 1, 1)\nwhile d <= date(2024, 12, 31):\n    if d.month == 2 and d.day == 29: ...\n    d += timedelta(days=1)\n# 手写闰年：y % 400 == 0 or (y % 4 == 0 and y % 100 != 0)"
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+    "version":  1,
+    "updated_at":  "2026-12-20T20:02:00+08:00",
+    "subjects":  [
+                     {
+                         "id":  "english",
+                         "name":  "英语",
+                         "heading":  "英语",
+                         "intro":  "文章阅读 · 44–45 个核心词成簇",
+                         "order":  1,
+                         "status":  "active",
+                         "start_date":  "2026-12-20",
+                         "kind":  "english_words",
+                         "progress":  "day_index",
+                         "cycle_days":  56,
+                         "template":  "data/templates/英语文章模板.md",
+                         "added_at":  "2026-12-20",
+                         "removed_at":  null
+                     },
+                     {
+                         "id":  "lanqiao",
+                         "name":  "编程",
+                         "heading":  "编程",
+                         "intro":  "Python B 组 × 数据结构每日一题",
+                         "order":  2,
+                         "status":  "active",
+                         "start_date":  "2026-12-20",
+                         "kind":  "lanqiao",
+                         "progress":  "day_index",
+                         "cycle_days":  56,
+                         "template":  "data/templates/蓝桥杯每日一题模板.md",
+                         "plan":  "data/plan/蓝桥杯_每日计划.json",
+                         "added_at":  "2026-12-20",
+                         "removed_at":  null
+                     },
+                     {
+                         "id":  "math",
+                         "name":  "数学",
+                         "heading":  "数学",
+                         "intro":  "高数每日一课",
+                         "order":  3,
+                         "status":  "active",
+                         "start_date":  "2027-01-09",
+                         "kind":  "math_schedule",
+                         "progress":  "learning_date",
+                         "template":  "data/templates/数学每日一课模板.md",
+                         "plan":  "data/plan/考研数学_每日课表.json",
+                         "added_at":  "2026-12-20",
+                         "removed_at":  null
+                     }
+                 ]
+}

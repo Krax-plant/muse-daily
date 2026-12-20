@@ -4,7 +4,10 @@ on:
   push:
     branches: [main]
     paths:
-      - "site/**"
+      - "site/archive/*.md"
+      - "data/**"
+      - "tools/**"
+      - "site/assets/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -18,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build-and-deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -26,6 +29,24 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate latest archive markdown
+        run: |
+          LATEST=$(ls site/archive/????-??-??.md | sort | tail -n 1)
+          DATE=$(basename "$LATEST" .md)
+          if [ "$DATE" = "2026-12-20" ]; then
+            python tools/validate_day.py "$DATE" --md "$LATEST" --allow-legacy-headings
+          else
+            python tools/validate_day.py "$DATE" --md "$LATEST"
+          fi
+
+      - name: Build interactive site
+        run: python tools/build_site.py
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
