@@ -3,7 +3,7 @@
 > 生成时间：2026-12-20（北京时间）
 > 本地仓库路径：`F:\WorkBuddy\product\2026-12-20-13-48-50\muse-daily`
 > 线上仓库 / Pages：`https://github.com/Krax-plant/muse-daily` / `https://krax-plant.github.io/muse-daily/`
-> 当前状态：**本地修复、校验与无头浏览器实测已完成；尚未执行 `git commit` / `git push`，等待用户验证后再行动**。
+> 当前状态：**已提交并推送 `origin/main`（commit `6eab7b1`）；GitHub Actions `Deploy Pages` 成功（run `50625022529`），线上 Pages 已验收可用**。
 > 开课日规则：数学自 **2027-01-09** 开课（`data/subjects.json` 的 `start_date`），此前不输出、不校验、cursor 冻结；Day 1（2026-12-20）当前仅 **英语 / 编程** 2 件。
 > 凭据声明：本文档与仓库内不含任何 PAT、API Key、Token 或个人隐私。
 
@@ -118,15 +118,8 @@
 1. **修复第 2 轮前端审计的 6 项问题** — 已完成（见第四节修复结果）。
 2. **重新运行本地验证** — 已完成（见第三节第 4 条）。
 3. **敏感信息扫描** — 已完成：工作区无 PAT / API Key / 个人邮箱匹配，无 `>1MB` 文件，无 `beyond_ks3000.json` / `netem_reranked.json` / 大纲词汇中间 JSON。
-4. **提交并推送（尚未执行，等待用户验证后再行动）**：
-   ```powershell
-   git add .github/workflows/pages.yml data/ tools/ site/ devlog/
-   git commit -m "feat: add interactive daily learning workbench and validation pipeline"
-   git push origin main
-   ```
-5. **验收线上 Pages（推送后执行）**：
-   - 运行 `gh run list -R Krax-plant/muse-daily --limit 3` 确认 workflow `completed / success`；
-   - 打开 `https://krax-plant.github.io/muse-daily/` 验证桌面端与手机端切换正常。
+4. **提交并推送** — 已完成：commit `6eab7b1`（`feat: add interactive daily learning workbench and validation pipeline`），已推送 `origin/main`。
+5. **验收线上 Pages** — 已完成：Actions `Deploy Pages` run `50625022529` 成功；线上 `/`、`/favicon.ico`、`/archive/`、`/archive/2026-12-20.md`、`/data/days.js` 均 `200`；首页仅英语 / 编程两科，公开 Markdown 无本地路径 / 考研字样。
 
 ---
 
@@ -156,4 +149,4 @@
 - `validate_day.py`：正常 Day 1 PASS；删 5 行词汇注释 → `vocab table has 40 row(s), expected 45` + `word coverage 40/45` FAIL；追加 `已存档：F:\...` → `local absolute path or archive footer is forbidden` FAIL；步骤 1 条。
 - 无头 Chrome（`file://`）：英语视图无笑话占位框、代码步骤 1 条、未知日期显示未找到且资源请求无 2099、非法格式提示、合法日期正常、归档页 favicon 链接、320px 无横向溢出，全部 PASS。
 - 本地 HTTP 服务：`/favicon.ico` 200 且为合法 ICO/PNG，`/archive/2026-12-20.md` 无 `已存档` / `F:\` / `考研` 且含 `45 个核心词`。
-- 仍未执行 `git commit` / `git push`。
+- 已随 commit `6eab7b1` 推送并部署成功。
