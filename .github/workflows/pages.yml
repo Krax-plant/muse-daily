@@ -29,13 +29,42 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
 
+      - name: Detect archive validation scope
+        id: scope
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "validate=true" >> "$GITHUB_OUTPUT"
+            echo "Manual run: deep validation enabled."
+            exit 0
+          fi
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            echo "validate=true" >> "$GITHUB_OUTPUT"
+            echo "Before commit unavailable: deep validation enabled."
+            exit 0
+          fi
+          CHANGED=$(git diff --name-only "$BEFORE" "${{ github.sha }}")
+          echo "Changed files:"
+          echo "$CHANGED"
+          if printf '%s\n' "$CHANGED" | grep -Eq '^site/archive/.*\.md$|^tools/'; then
+            echo "validate=true" >> "$GITHUB_OUTPUT"
+            echo "Archive or tooling changed: deep validation enabled."
+          else
+            echo "validate=false" >> "$GITHUB_OUTPUT"
+            echo "Only registry/state/metadata changed: skip archive validation."
+          fi
+
       - name: Validate latest archive markdown
+        if: steps.scope.outputs.validate == 'true'
         run: |
           LATEST=$(ls site/archive/????-??-??.md | sort | tail -n 1)
           DATE=$(basename "$LATEST" .md)
