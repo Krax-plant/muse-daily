@@ -1,4 +1,4 @@
-# Muse 每日学习三件套 · 网页发布任务指令（草案 v0.4 · 含开课日、暂停顺延、科目增删更换）
+# Muse 每日学习三件套 · 网页发布任务指令（草案 v0.5 · 含开课日、洛谷真题、暂停顺延、科目增删更换）
 
 > 用法：仓库与数据准备好后，把本文件全文发给 Muse 的专用对话/侧边聊天。第一次先补一句：「先只试跑一次 2026-12-20（Day 1），不要创建定时任务；把结果链接和校验发我。」
 > 验收通过后，再对它说：「把上面这套任务设成每天北京时间上午 10:00 自动执行，每次执行都按同一份指令来做。」
@@ -9,7 +9,8 @@
 > - `https://krax-plant.github.io/muse-daily` → `https://krax-plant.github.io/muse-daily`
 >
 > 版本记录：
-> - v0.4（本版）：`subjects.json` 科目支持可选 `start_date`（开课日）；`learning_date < start_date` 的 active 科目视为未开课，不出现在当天页面、不校验、不推进 cursor。数学 `start_date = 2027-01-09`，此前不学预备期（2026-12-20 → 2027-01-08 课表条目不使用），1.9 起从基础30讲·第1讲开始。
+> - v0.5（本版）：蓝桥杯真题来源统一为**洛谷（Luogu）**——`data/plan/蓝桥杯_每日计划.json` 每天新增 `luogu` 字段（`[{"pid","title","diff"}]`，题面与提交地址 `https://www.luogu.com.cn/problem/{pid}`）；普通日出当天对应专题的蓝桥杯 B 组/Python B 组真题，周测日拆解、套卷日给整套省赛 Python B 题单，`luogu` 为空才自编示例题；回复模板网页链接改为 `index.html?date={today}`（原 `/archive/{today}.html` 为 404）。
+> - v0.4：`subjects.json` 科目支持可选 `start_date`（开课日）；`learning_date < start_date` 的 active 科目视为未开课，不出现在当天页面、不校验、不推进 cursor。数学 `start_date = 2027-01-09`，此前不学预备期（2026-12-20 → 2027-01-08 课表条目不使用），1.9 起从基础30讲·第1讲开始。
 > - v0.3：页面不再写死三件，改由 `data/subjects.json` 的启用科目按 `order` 生成；支持新增/删除/替换/排序/单科暂停科目；每科在 `data/state/progress.json` 的 `cursors` 里独立计数；新增 `data/state/overrides.json` 支持某天某科跳过或换内容；标题/导语/编号动态生成。详见 `Muse任务包/科目增删与更换机制.md`。
 > - v0.2：Day N 改由 `next_day` 推进 + 暂停顺延（`paused_until`）。
 
@@ -86,13 +87,14 @@
 ### 2.2 `kind = lanqiao`（蓝桥杯 Python B 组 × 数据结构）
 
 - `e = 蓝桥杯计划.days[str(i)]`，`cycle = floor(c / 56) + 1`。
+- **真题来源：洛谷（Luogu）**。题库入口 https://www.luogu.com.cn/problem/list?keyword=蓝桥杯 （标签：蓝桥杯省赛 https://www.luogu.com.cn/problem/list?tag=363 、蓝桥杯国赛 https://www.luogu.com.cn/problem/list?tag=361 ）。计划里每天有 `e.luogu` 列表：`[{"pid","title","diff"}]`，题面与提交地址 = `https://www.luogu.com.cn/problem/{pid}`；题目、思路、参考代码一律以这些洛谷真题为准，提交也在洛谷完成。
 - 读 `data/templates/蓝桥杯每日一题模板.md` 并严格按格式输出：
   1. 今日考点 + 408 对应概念速记（取自 e.theme、e.ds408、e.pyb）；
-  2. 去我的题库筛题的关键词、建议题量（普通日 2–3 题）、限时与 A/B/C/R 通过标准（**不另出题单**，我已有题库）；
-  3. 1 道同类型典型题：题目、输入输出格式、样例、数据范围、思路（暴力 → 正解）、可直接运行的 Python 标准库参考代码、时间/空间复杂度、易错点；
+  2. **今日真题（洛谷）**：逐条列出当天 `e.luogu` 的题号、题名、难度（`diff`：1 入门 · 2 普及- · 3 普及/提高- · 4 普及+/提高 · 5 提高+/省选-）与链接，并写一句「到洛谷按题号提交；做不出先写暴力拿部分分」。`e.luogu` 为空时写一行「今日无对应 B 组真题，自编示例题见下」，然后正常自编；
+  3. **今日一题**：从 `e.luogu` 里选 1 道（优先 diff 最低的）讲解——写「题目解读」（用自己的话概括题意、输入输出与数据范围，**不要整段复制洛谷题面**；题意拿不准就只给题号+链接+考点方向，不编造题面）、思路（暴力 → 正解）、可直接运行的 Python 标准库参考代码、时间/空间复杂度、易错点；`e.luogu` 为空时按模板自编 1 道同类型示例题（结果填空或编程题）；
   4. 今日模板默写项（e.template，可查 `data/plan/蓝桥杯_每日计划.json` 的 `templates`）+ 计划里的今日任务（e.task）。
-- 若 e.is_test 为 true：不出新题，改为「限时安排（60–120 分钟或 4 小时套卷）+ 题库筛题关键词 + 复盘清单」；套卷优先用我题库里的 pyB 省赛真题（2026 https://www.dotcpp.com/oj/1183/ ，2025 https://www.dotcpp.com/oj/1168/ ，2024 https://www.dotcpp.com/oj/1120/ ）。
-- 若 cycle ≥ 2：同主题加大难度或改为限时自测（先出题 + 提示，后给解析），优先错题回炉与模板默写。
+- 若 `e.is_test` 为 true：不出新题。周测日（`e.luogu` 2–5 题）从中选 2–3 道拆解（每题：题号+题名+链接+限时+一句话关键思路）+ 复盘清单；套卷日 / 复盘日（`e.luogu` ≥ 6 题，即整套省赛 Python B）按 `e.luogu` 列出整套题单（题号+题名+链接+建议顺序：先填空后编程），写「限时 4 小时 + 复盘清单」，复盘日沿用同一套题号做错题回炉，不另出题。
+- 若 cycle ≥ 2：同主题加大难度或改为限时自测（先出题 + 提示，后给解析），优先用 `e.luogu` 里难度更高的题做错题回炉与模板默写。
 
 ### 2.3 `kind = math_schedule`（考研数学 · 张宇，只含高等数学）
 
@@ -149,7 +151,7 @@
 
 ```
 已发布 · {today} · Day N · {m} 件
-网页：https://krax-plant.github.io/muse-daily/archive/{today}.html
+网页：https://krax-plant.github.io/muse-daily/index.html?date={today}
 校验：{按小节顺序，用 ｜ 连接：英语 512 词（400–600）/词覆盖 45/45 ｜ 蓝桥杯 day=6 is_test=false ｜ 数学 2026-12-25 已命中 ｜ 政治 第 3 讲 已生成}
 存档：site/archive/{today}.md
 ```

@@ -10,7 +10,24 @@
    "pyb": "pyB 第一题常是模拟/填空，读题+估算数据范围是保命技能",
    "task": "3 道模拟题：回合制游戏、排队叫号、日期推演；用 1e8 次运算≈1s 估算能否暴力",
    "template": "io",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12133",
+     "title": "[蓝桥杯 2025 省 B] 产值调整",
+     "diff": 2
+    },
+    {
+     "pid": "P12170",
+     "title": "[蓝桥杯 2025 省 Python B] 攻击次数",
+     "diff": 1
+    },
+    {
+     "pid": "P12172",
+     "title": "[蓝桥杯 2025 省 Python B] LQ 图形",
+     "diff": 1
+    }
+   ]
   },
   "2": {
    "day": 2,
@@ -20,7 +37,24 @@
    "pyb": "填空 A/B 常考数位枚举、范围枚举；编程题先想暴力分",
    "task": "3 题：数位拆分、勾股数/质因数枚举、反向枚举（从答案找条件）",
    "template": "brute",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12340",
+     "title": "[蓝桥杯 2025 省 AB/Python B 第二场] 旗帜",
+     "diff": 2
+    },
+    {
+     "pid": "P10424",
+     "title": "[蓝桥杯 2024 省 B] 好数",
+     "diff": 2
+    },
+    {
+     "pid": "P11001",
+     "title": "[蓝桥杯 2024 省 Python B] 连连看",
+     "diff": 2
+    }
+   ]
   },
   "3": {
    "day": 3,
@@ -30,7 +64,24 @@
    "pyb": "回文、子串计数、字母频次、字符串构造题",
    "task": "3 题：回文判断与构造、同构字符串、统计子串出现次数",
    "template": "str",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12173",
+     "title": "[蓝桥杯 2025 省 Python B] 最多次数",
+     "diff": 2
+    },
+    {
+     "pid": "P12171",
+     "title": "[蓝桥杯 2025 省 Python B] 最长字符串",
+     "diff": 2
+    },
+    {
+     "pid": "P9244",
+     "title": "[蓝桥杯 2023 省 B] 子串简写",
+     "diff": 2
+    }
+   ]
   },
   "4": {
    "day": 4,
@@ -40,7 +91,19 @@
    "pyb": "datetime 库 + 闰年/月天数手写模板；pyB 高频送分题",
    "task": "2 题：两个日期间隔、遍历日期找满足条件的天数（如回文日期）",
    "template": "date",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12121",
+     "title": "[蓝桥杯 2024 省 B 第二场] 进制",
+     "diff": 2
+    },
+    {
+     "pid": "P10999",
+     "title": "[蓝桥杯 2024 省 Python B] 穿越时空之门",
+     "diff": 2
+    }
+   ]
   },
   "5": {
    "day": 5,
@@ -50,7 +113,24 @@
    "pyb": "sorted 多关键字、lambda、逆序；结构体排序思想",
    "task": "3 题：成绩多关键字排序、区间合并、按规则重排字符串",
    "template": "sort",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P16235",
+     "title": "[蓝桥杯 2026 省 B] 蓝桥竞技",
+     "diff": 2
+    },
+    {
+     "pid": "P12134",
+     "title": "[蓝桥杯 2025 省 B] 画展布置",
+     "diff": 2
+    },
+    {
+     "pid": "P12342",
+     "title": "[蓝桥杯 2025 省 B/Python B 第二场] 数列差分",
+     "diff": 2
+    }
+   ]
   },
   "6": {
    "day": 6,
@@ -60,7 +140,24 @@
    "pyb": "区间和、子矩阵和、区间加减；O(n) 预处理换 O(1) 查询",
    "task": "3 题：一维前缀和、二维前缀和、差分数组区间修改",
    "template": "prefix",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8649",
+     "title": "[蓝桥杯 2017 省 B] k 倍区间",
+     "diff": 2
+    },
+    {
+     "pid": "P16236",
+     "title": "[蓝桥杯 2026 省 B] LQ 聚合",
+     "diff": 3
+    },
+    {
+     "pid": "P16238",
+     "title": "[蓝桥杯 2026 省 B] 理想温度",
+     "diff": 3
+    }
+   ]
   },
   "7": {
    "day": 7,
@@ -68,9 +165,31 @@
    "theme": "第1周周测",
    "ds408": "复杂度 + 数组综合",
    "pyb": "限时 90 分钟：2024/2025 pyB 真题 A、B 填空题 + 2 道编程题",
-   "task": "先做 2024 十五届 A 穿越时空之门、B 数字串个数；对答案后把错因写进错题本",
+   "task": "先做 2024 十五届 A 穿越时空之门（洛谷 P10999）、B 数字串个数（洛谷 P11000）；对答案后把错因写进错题本",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P12344",
+     "title": "[蓝桥杯 2025 省 B/Python B 第二场] 破解信息",
+     "diff": 2
+    },
+    {
+     "pid": "P12339",
+     "title": "[蓝桥杯 2025 省 B/Python B 第二场] 25 之和",
+     "diff": 1
+    },
+    {
+     "pid": "P12337",
+     "title": "[蓝桥杯 2025 省 AB/Python B 第二场] 密密摆放",
+     "diff": 1
+    },
+    {
+     "pid": "P11002",
+     "title": "[蓝桥杯 2024 省 Python B] 神奇闹钟",
+     "diff": 2
+    }
+   ]
   },
   "8": {
    "day": 8,
@@ -80,7 +199,24 @@
    "pyb": "有序查找、bisect_left/right、二分答案（最小化最大值）",
    "task": "3 题：lower_bound 手写、第一个 ≥x 的位置、答案二分（切绳子/分巧克力）",
    "template": "binary",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12380",
+     "title": "[蓝桥杯 2023 省 Python B] 管道",
+     "diff": 3
+    },
+    {
+     "pid": "P12370",
+     "title": "[蓝桥杯 2022 省 Python B] 技能升级",
+     "diff": 3
+    },
+    {
+     "pid": "P8749",
+     "title": "[蓝桥杯 2021 省 B] 杨辉三角形",
+     "diff": 3
+    }
+   ]
   },
   "9": {
    "day": 9,
@@ -90,7 +226,24 @@
    "pyb": "最长不重复子串、最短覆盖、有序数组两数之和",
    "task": "3 题：最长无重复子串、长度最小子数组、接雨水/三数之和",
    "template": "twoptr",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8783",
+     "title": "[蓝桥杯 2022 省 B] 统计子矩阵",
+     "diff": 3
+    },
+    {
+     "pid": "P16796",
+     "title": "[蓝桥杯 2026 国 B] 灯带修补",
+     "diff": 3
+    },
+    {
+     "pid": "P9422",
+     "title": "[蓝桥杯 2023 国 B] 合并数列",
+     "diff": 3
+    }
+   ]
   },
   "10": {
    "day": 10,
@@ -100,7 +253,19 @@
    "pyb": "频次统计、两数之和、去重、分组聚合",
    "task": "3 题：两数之和、字母异位词分组、最长连续序列",
    "template": "hash",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P10907",
+     "title": "[蓝桥杯 2024 国 B] 蚂蚁开会",
+     "diff": 3
+    },
+    {
+     "pid": "P8630",
+     "title": "[蓝桥杯 2015 国 B] 密文搜索",
+     "diff": 3
+    }
+   ]
   },
   "11": {
    "day": 11,
@@ -110,7 +275,14 @@
    "pyb": "括号匹配、下一个更大元素、柱状图最大矩形",
    "task": "3 题：有效括号、每日温度（单调栈）、逆波兰表达式求值",
    "template": "stack",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12271",
+     "title": "[蓝桥杯 2024 国 Python B] 括号与字母",
+     "diff": 4
+    }
+   ]
   },
   "12": {
    "day": 12,
@@ -120,7 +292,24 @@
    "pyb": "BFS 的容器、滑动窗口最值（单调队列）",
    "task": "3 题：用 deque 实现滑动窗口最大值、队列模拟、简单 BFS 预热",
    "template": "deque",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8662",
+     "title": "[蓝桥杯 2018 省 AB] 全球变暖",
+     "diff": 2
+    },
+    {
+     "pid": "P9243",
+     "title": "[蓝桥杯 2023 省 B] 岛屿个数",
+     "diff": 3
+    },
+    {
+     "pid": "P8679",
+     "title": "[蓝桥杯 2019 省 B] 填空问题",
+     "diff": 3
+    }
+   ]
   },
   "13": {
    "day": 13,
@@ -130,7 +319,24 @@
    "pyb": "归并求逆序对、第 K 大（快排/堆）",
    "task": "3 题：逆序对计数、数组第 k 大、按频率排序",
    "template": "sort2",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P16819",
+     "title": "[蓝桥杯 2026 国 Python B] 最小耗水定额",
+     "diff": 3
+    },
+    {
+     "pid": "P8800",
+     "title": "[蓝桥杯 2022 国 B] 卡牌",
+     "diff": 3
+    },
+    {
+     "pid": "P12385",
+     "title": "[蓝桥杯 2023 省 Python B] 异或和",
+     "diff": 4
+    }
+   ]
   },
   "14": {
    "day": 14,
@@ -140,7 +346,29 @@
    "pyb": "限时 120 分钟：3 道综合题（前缀和/二分/单调栈）",
    "task": "整理本周错题；408 选择题：栈的出栈序列、哈希 ASL 各 5 道",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P12363",
+     "title": "[蓝桥杯 2022 省 Python B] 排列字母",
+     "diff": 1
+    },
+    {
+     "pid": "P8647",
+     "title": "[蓝桥杯 2017 省 AB] 分巧克力",
+     "diff": 2
+    },
+    {
+     "pid": "P10909",
+     "title": "[蓝桥杯 2024 国 B] 立定跳远",
+     "diff": 3
+    },
+    {
+     "pid": "P12269",
+     "title": "[蓝桥杯 2024 国 Python B] 切木棒",
+     "diff": 3
+    }
+   ]
   },
   "15": {
    "day": 15,
@@ -150,7 +378,24 @@
    "pyb": "递归枚举、递归改记忆化搜索、递归深度（Python 默认 1000）",
    "task": "3 题：爬楼梯、斐波那契记忆化、递归求组合数",
    "template": "recursion",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P16260",
+     "title": "[蓝桥杯 2026 省 Python/Java B 组] 和平干饭日",
+     "diff": 2
+    },
+    {
+     "pid": "P8786",
+     "title": "[蓝桥杯 2022 省 B] 李白打酒加强版",
+     "diff": 3
+    },
+    {
+     "pid": "P16798",
+     "title": "[蓝桥杯 2026 国 B] Token 词元",
+     "diff": 3
+    }
+   ]
   },
   "16": {
    "day": 16,
@@ -160,7 +405,24 @@
    "pyb": "子集/排列/组合枚举、剪枝降复杂度",
    "task": "3 题：子集枚举、全排列、N 皇后（剪枝）",
    "template": "dfs",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P9241",
+     "title": "[蓝桥杯 2023 省 B] 飞机降落",
+     "diff": 3
+    },
+    {
+     "pid": "P15435",
+     "title": "[蓝桥杯 2025 国 Python B] 免费披萨",
+     "diff": 2
+    },
+    {
+     "pid": "P12270",
+     "title": "[蓝桥杯 2024 国 Python B] 马与象",
+     "diff": 3
+    }
+   ]
   },
   "17": {
    "day": 17,
@@ -170,7 +432,24 @@
    "pyb": "岛屿数量、迷宫路径、填数游戏",
    "task": "3 题：岛屿数量、迷宫可达路径数、单词搜索",
    "template": "dfs",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P9425",
+     "title": "[蓝桥杯 2023 国 B] AB 路线",
+     "diff": 3
+    },
+    {
+     "pid": "P8801",
+     "title": "[蓝桥杯 2022 国 B] 最大数字",
+     "diff": 3
+    },
+    {
+     "pid": "P8674",
+     "title": "[蓝桥杯 2018 国 B] 调手表",
+     "diff": 3
+    }
+   ]
   },
   "18": {
    "day": 18,
@@ -180,7 +459,14 @@
    "pyb": "迷宫最短步数、多源 BFS、连通块",
    "task": "3 题：迷宫最短路、多源 BFS（腐烂的橘子）、蛇形填数",
    "template": "bfs",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P15439",
+     "title": "[蓝桥杯 2025 国 Python B] 连通块",
+     "diff": 4
+    }
+   ]
   },
   "19": {
    "day": 19,
@@ -190,7 +476,24 @@
    "pyb": "前中后序、层序、BST 验证；heapq 优先队列",
    "task": "3 题：迭代式遍历、验证二叉搜索树、最小堆合并果子",
    "template": "tree",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12343",
+     "title": "[蓝桥杯 2025 省 AB/Python B 第二场] 树上寻宝",
+     "diff": 2
+    },
+    {
+     "pid": "P12126",
+     "title": "[蓝桥杯 2024 省 B 第二场] 狡兔 k 窟",
+     "diff": 3
+    },
+    {
+     "pid": "P8755",
+     "title": "[蓝桥杯 2021 省 AB2] 负载均衡",
+     "diff": 3
+    }
+   ]
   },
   "20": {
    "day": 20,
@@ -200,7 +503,24 @@
    "pyb": "连通块、朋友圈、判环；路径压缩 + 按秩合并",
    "task": "3 题：朋友圈、岛屿数量（并查集版）、冗余连接",
    "template": "dsu",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P16237",
+     "title": "[蓝桥杯 2026 省 B] 应急布线",
+     "diff": 3
+    },
+    {
+     "pid": "P12176",
+     "title": "[蓝桥杯 2025 省 Python B] 书架还原",
+     "diff": 2
+    },
+    {
+     "pid": "P11005",
+     "title": "[蓝桥杯 2024 省 Python B] 缴纳过路费",
+     "diff": 3
+    }
+   ]
   },
   "21": {
    "day": 21,
@@ -210,7 +530,29 @@
    "pyb": "限时 120 分钟：DFS/BFS 各 2 题 + 408 选择题 10 道",
    "task": "复盘 DFS/BFS 模板；把“何时用 DFS、何时用 BFS”写成一句话",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P12123",
+     "title": "[蓝桥杯 2024 省 B 第二场] 传送阵",
+     "diff": 3
+    },
+    {
+     "pid": "P12266",
+     "title": "[蓝桥杯 2024 国 Python B] 不同的总分值",
+     "diff": 2
+    },
+    {
+     "pid": "P8736",
+     "title": "[蓝桥杯 2020 国 B] 游园安排",
+     "diff": 3
+    },
+    {
+     "pid": "P8655",
+     "title": "[蓝桥杯 2017 国 B] 发现环",
+     "diff": 3
+    }
+   ]
   },
   "22": {
    "day": 22,
@@ -220,7 +562,24 @@
    "pyb": "区间调度、找零、加油、田忌赛马；排序 + 贪心选择",
    "task": "3 题：区间选点/最大不相交区间、分发饼干、货仓选址",
    "template": "greedy",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12135",
+     "title": "[蓝桥杯 2025 省 B] 水质检测",
+     "diff": 3
+    },
+    {
+     "pid": "P11006",
+     "title": "[蓝桥杯 2024 省 Python B] 纯职业小组",
+     "diff": 3
+    },
+    {
+     "pid": "P8782",
+     "title": "[蓝桥杯 2022 省 B] X 进制减法",
+     "diff": 3
+    }
+   ]
   },
   "23": {
    "day": 23,
@@ -230,7 +589,24 @@
    "pyb": "Top-K、合并 K 个有序表、数据流中位数",
    "task": "3 题：数组第 k 大、合并 K 个有序表、前 K 个高频元素",
    "template": "heap",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8787",
+     "title": "[蓝桥杯 2022 省 B] 砍竹子",
+     "diff": 3
+    },
+    {
+     "pid": "P8683",
+     "title": "[蓝桥杯 2019 省 B] 后缀表达式",
+     "diff": 3
+    },
+    {
+     "pid": "P8669",
+     "title": "[蓝桥杯 2018 省 B] 乘积最大",
+     "diff": 3
+    }
+   ]
   },
   "24": {
    "day": 24,
@@ -240,7 +616,24 @@
    "pyb": "建图、连通分量、二分图判定、度统计",
    "task": "3 题：有向图可达性、二分图判定、统计连通块大小",
    "template": "graph",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8785",
+     "title": "[蓝桥杯 2022 省 B] 扫雷",
+     "diff": 3
+    },
+    {
+     "pid": "P10912",
+     "title": "[蓝桥杯 2024 国 B] 数星星",
+     "diff": 4
+    },
+    {
+     "pid": "P12275",
+     "title": "[蓝桥杯 2024 国 Python B] 工厂",
+     "diff": 4
+    }
+   ]
   },
   "25": {
    "day": 25,
@@ -250,7 +643,8 @@
    "pyb": "Kahn 算法 + 判环；课程表、任务调度",
    "task": "2 题：课程表（判环）、输出字典序最小的拓扑序（堆优化）",
    "template": "topo",
-   "is_test": false
+   "is_test": false,
+   "luogu": []
   },
   "26": {
    "day": 26,
@@ -260,7 +654,19 @@
    "pyb": "堆优化 Dijkstra（非负权）；单源最短路模板",
    "task": "2 题：单源最短路模板、城市间最短时间（多源/多次查询）",
    "template": "dijkstra",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8724",
+     "title": "[蓝桥杯 2020 省 AB3] 限高杆",
+     "diff": 4
+    },
+    {
+     "pid": "P8802",
+     "title": "[蓝桥杯 2022 国 B] 出差",
+     "diff": 3
+    }
+   ]
   },
   "27": {
    "day": 27,
@@ -270,7 +676,14 @@
    "pyb": "Kruskal + 并查集；Prim 了解",
    "task": "2 题：最小生成树模板（Kruskal）、裸 Prim 对比；了解 Floyd 三重循环",
    "template": "mst",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8731",
+     "title": "[蓝桥杯 2020 国 AB] 出租车",
+     "diff": 5
+    }
+   ]
   },
   "28": {
    "day": 28,
@@ -280,7 +693,29 @@
    "pyb": "限时 120 分钟：图论 2–3 题 + 并查集复习",
    "task": "重写 Dijkstra、Kruskal、拓扑排序模板各 1 遍（不看答案）",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P8637",
+     "title": "[蓝桥杯 2016 省 B] 交换瓶子",
+     "diff": 3
+    },
+    {
+     "pid": "P8597",
+     "title": "[蓝桥杯 2013 省 B] 翻硬币",
+     "diff": 2
+    },
+    {
+     "pid": "P16795",
+     "title": "[蓝桥杯 2026 国 B] 奇偶校验排列",
+     "diff": 2
+    },
+    {
+     "pid": "P12836",
+     "title": "[蓝桥杯 2025 国 B] 翻倍",
+     "diff": 3
+    }
+   ]
   },
   "29": {
    "day": 29,
@@ -290,7 +725,24 @@
    "pyb": "最大公约数、最小公倍数、扩展欧几里得入门",
    "task": "3 题：gcd 与 lcm、同余方程入门、线性同余求最小解",
    "template": "math",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P16262",
+     "title": "[蓝桥杯 2026 省 Python B 组] 定制展示盘",
+     "diff": 2
+    },
+    {
+     "pid": "P8754",
+     "title": "[蓝桥杯 2021 省 AB2] 完全平方数",
+     "diff": 2
+    },
+    {
+     "pid": "P8682",
+     "title": "[蓝桥杯 2019 省 B] 等差数列",
+     "diff": 2
+    }
+   ]
   },
   "30": {
    "day": 30,
@@ -300,7 +752,24 @@
    "pyb": "试除法判素数、埃氏筛、线性筛、质因数分解",
    "task": "3 题：计数质数、区间内质数个数（筛）、分解质因数",
    "template": "sieve",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P9420",
+     "title": "[蓝桥杯 2023 国 B] 子 2023 / 双子数",
+     "diff": 2
+    },
+    {
+     "pid": "P12174",
+     "title": "[蓝桥杯 2025 省 Python B] A · B Problem",
+     "diff": 3
+    },
+    {
+     "pid": "P10426",
+     "title": "[蓝桥杯 2024 省 B] 宝石组合",
+     "diff": 3
+    }
+   ]
   },
   "31": {
    "day": 31,
@@ -310,7 +779,24 @@
    "pyb": "快速幂模板、取模运算性质、费马小定理/逆元入门",
    "task": "3 题：计算 a^b mod p、斐波那契第 n 项（矩阵快速幂了解）、组合数取模",
    "template": "powmod",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12137",
+     "title": "[蓝桥杯 2025 省 B] 装修报价",
+     "diff": 3
+    },
+    {
+     "pid": "P12369",
+     "title": "[蓝桥杯 2022 省 Python B] 全排列的价值",
+     "diff": 3
+    },
+    {
+     "pid": "P8646",
+     "title": "[蓝桥杯 2017 省 AB] 包子凑数",
+     "diff": 3
+    }
+   ]
   },
   "32": {
    "day": 32,
@@ -320,7 +806,19 @@
    "pyb": "nPr/nCr、组合数递推、二项式定理、卡特兰数了解",
    "task": "3 题：组合数计算、走方格路径数、括号序计数（卡特兰）",
    "template": "comb",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P15431",
+     "title": "[蓝桥杯 2025 国 Python B] 派对邀请方案",
+     "diff": 3
+    },
+    {
+     "pid": "P8762",
+     "title": "[蓝桥杯 2021 国 ABC] 123",
+     "diff": 3
+    }
+   ]
   },
   "33": {
    "day": 33,
@@ -330,7 +828,19 @@
    "pyb": "容斥原理、鸽巢原理、反面考虑",
    "task": "2 题：1~n 中能被 a 或 b 整除的数的个数、至少与至多问题",
    "template": "ie",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P11000",
+     "title": "[蓝桥杯 2024 省 Python B] 数字串个数",
+     "diff": 2
+    },
+    {
+     "pid": "P8725",
+     "title": "[蓝桥杯 2020 省 AB3] 画中漂流",
+     "diff": 3
+    }
+   ]
   },
   "34": {
    "day": 34,
@@ -338,9 +848,26 @@
    "theme": "位运算",
    "ds408": "计算机基础：进制转换、补码",
    "pyb": "异或性质（消消乐）、lowbit、子集枚举、前缀异或",
-   "task": "3 题：数组中只出现一次的两个数、统计二进制 1 的个数、2025 十六届“异或和”思路复现",
+   "task": "3 题：数组中只出现一次的两个数、统计二进制 1 的个数、2025 十六届“异或和”（洛谷 P12177）思路复现",
    "template": "bit",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12177",
+     "title": "[蓝桥杯 2025 省 Python B] 异或和",
+     "diff": 3
+    },
+    {
+     "pid": "P8771",
+     "title": "[蓝桥杯 2022 省 B] 填空问题",
+     "diff": 2
+    },
+    {
+     "pid": "P15434",
+     "title": "[蓝桥杯 2025 国 Python B] 三角形构造",
+     "diff": 2
+    }
+   ]
   },
   "35": {
    "day": 35,
@@ -350,7 +877,29 @@
    "pyb": "限时 120 分钟：2024 B 数字串个数、2025 异或和等真题 + 2 道小题",
    "task": "整理数论模板；把“会暴力拿部分分”的写法也保留",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P8636",
+     "title": "[蓝桥杯 2016 省 AB] 最大比例",
+     "diff": 3
+    },
+    {
+     "pid": "P16814",
+     "title": "[蓝桥杯 2026 国 Python B] 蓝桥大富翁",
+     "diff": 3
+    },
+    {
+     "pid": "P16800",
+     "title": "[蓝桥杯 2026 国 B] 方和质数",
+     "diff": 3
+    },
+    {
+     "pid": "P12831",
+     "title": "[蓝桥杯 2025 国 B] 互质藏卡",
+     "diff": 3
+    }
+   ]
   },
   "36": {
    "day": 36,
@@ -360,7 +909,24 @@
    "pyb": "定义状态、转移方程、初始化、遍历顺序四要素",
    "task": "3 题：爬楼梯、打家劫舍、最小花费爬楼梯",
    "template": "dp",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12175",
+     "title": "[蓝桥杯 2025 省 Python B] 园艺",
+     "diff": 2
+    },
+    {
+     "pid": "P12379",
+     "title": "[蓝桥杯 2023 省 Python B] 松散子序列",
+     "diff": 2
+    },
+    {
+     "pid": "P8742",
+     "title": "[蓝桥杯 2021 省 AB] 砝码称重",
+     "diff": 2
+    }
+   ]
   },
   "37": {
    "day": 37,
@@ -370,7 +936,24 @@
    "pyb": "LIS、LCS、最大子段和、数字三角形",
    "task": "3 题：最长递增子序列、最长公共子序列、最大子数组和",
    "template": "dp",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P16266",
+     "title": "[蓝桥杯 2026 省 Python B 组] 星光共鸣",
+     "diff": 3
+    },
+    {
+     "pid": "P9242",
+     "title": "[蓝桥杯 2023 省 B] 接龙数列",
+     "diff": 3
+    },
+    {
+     "pid": "P12381",
+     "title": "[蓝桥杯 2023 省 Python B] 保险箱",
+     "diff": 3
+    }
+   ]
   },
   "38": {
    "day": 38,
@@ -380,7 +963,19 @@
    "pyb": "一维滚动数组；容量倒序 vs 正序",
    "task": "3 题：0-1 背包模板、完全背包模板、分割等和子集",
    "template": "knapsack",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12207",
+     "title": "[蓝桥杯 2023 国 Python B] 划分",
+     "diff": 2
+    },
+    {
+     "pid": "P15436",
+     "title": "[蓝桥杯 2025 国 Python B] 魔法护盾",
+     "diff": 3
+    }
+   ]
   },
   "39": {
    "day": 39,
@@ -390,7 +985,19 @@
    "pyb": "二进制拆分优化、分组背包",
    "task": "2 题：多重背包（二进制拆分）、分组背包（选一门课）",
    "template": "knapsack",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8784",
+     "title": "[蓝桥杯 2022 省 B] 积木画",
+     "diff": 3
+    },
+    {
+     "pid": "P8667",
+     "title": "[蓝桥杯 2018 省 B] 递增三元组",
+     "diff": 3
+    }
+   ]
   },
   "40": {
    "day": 40,
@@ -400,7 +1007,19 @@
    "pyb": "石子合并、最长回文子序列；状压枚举子集",
    "task": "2 题：石子合并、旅行商问题（状压 DP）或开关灯问题",
    "template": "intervaldp",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8625",
+     "title": "[蓝桥杯 2015 省 B] 生命之树",
+     "diff": 3
+    },
+    {
+     "pid": "P12833",
+     "title": "[蓝桥杯 2025 国 B] 斐波那契字符串",
+     "diff": 3
+    }
+   ]
   },
   "41": {
    "day": 41,
@@ -410,7 +1029,19 @@
    "pyb": "树的直径、最大独立集、滑雪（记忆化）",
    "task": "2 题：打家劫舍 III（树形 DP）、滑雪（DFS+记忆化）",
    "template": "dp",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12830",
+     "title": "[蓝桥杯 2025 国 B] 新型锁",
+     "diff": 3
+    },
+    {
+     "pid": "P10914",
+     "title": "[蓝桥杯 2024 国 B] 跳石头",
+     "diff": 3
+    }
+   ]
   },
   "42": {
    "day": 42,
@@ -420,7 +1051,29 @@
    "pyb": "限时 150 分钟：0-1 背包 / 线性 DP / 区间 DP 各 1 题",
    "task": "把 DP 题按“状态定义”分类抄进错题本；重写背包一维模板",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P8707",
+     "title": "[蓝桥杯 2020 省 AB1] 走方格",
+     "diff": 2
+    },
+    {
+     "pid": "P10911",
+     "title": "[蓝桥杯 2024 国 B] 数位翻转",
+     "diff": 3
+    },
+    {
+     "pid": "P12211",
+     "title": "[蓝桥杯 2023 国 Python B] 翻转",
+     "diff": 3
+    },
+    {
+     "pid": "P12212",
+     "title": "[蓝桥杯 2023 国 Python B] 最大阶梯",
+     "diff": 3
+    }
+   ]
   },
   "43": {
    "day": 43,
@@ -430,7 +1083,19 @@
    "pyb": "朴素匹配会写；KMP 会套模板（省赛出现少，了解级）",
    "task": "2 题：朴素子串查找、KMP 模板题（如 28. 找出字符串中第一个匹配项的下标）",
    "template": "str",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12838",
+     "title": "[蓝桥杯 2025 国 B] 子串去重",
+     "diff": 3
+    },
+    {
+     "pid": "P12124",
+     "title": "[蓝桥杯 2024 省 B 第二场] 前缀总分",
+     "diff": 4
+    }
+   ]
   },
   "44": {
    "day": 44,
@@ -440,7 +1105,19 @@
    "pyb": "滚动哈希判重、最长重复子串、回文哈希",
    "task": "2 题：子串哈希判重、最长重复子串（二分+哈希）",
    "template": "hashstr",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P15432",
+     "title": "[蓝桥杯 2025 国 Python B] 修改密码",
+     "diff": 2
+    },
+    {
+     "pid": "P10906",
+     "title": "[蓝桥杯 2024 国 B] 合法密码",
+     "diff": 2
+    }
+   ]
   },
   "45": {
    "day": 45,
@@ -450,7 +1127,14 @@
    "pyb": "单点修改 + 前缀和查询；逆序对计数；树状数组求第 k 小（了解）",
    "task": "2 题：树状数组模板、逆序对计数（对比归并写法）",
    "template": "bitfy",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8613",
+     "title": "[蓝桥杯 2014 省 B] 小朋友排队",
+     "diff": 4
+    }
+   ]
   },
   "46": {
    "day": 46,
@@ -460,7 +1144,14 @@
    "pyb": "区间最值/区间和；懒标记了解（省赛少考）",
    "task": "1 题：线段树单点修改+区间求和模板；能读懂即可",
    "template": "segtree",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12372",
+     "title": "[蓝桥杯 2022 省 Python B] 最优清零方案",
+     "diff": 4
+    }
+   ]
   },
   "47": {
    "day": 47,
@@ -470,7 +1161,24 @@
    "pyb": "滑动窗口最值、柱状图最大矩形、接雨水",
    "task": "3 题：滑动窗口最大值、柱状图最大矩形、接雨水（单调栈）",
    "template": "stack",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P8661",
+     "title": "[蓝桥杯 2018 省 B] 日志统计",
+     "diff": 3
+    },
+    {
+     "pid": "P16267",
+     "title": "[蓝桥杯 2026 省 Python B 组] 位数求和",
+     "diff": 4
+    },
+    {
+     "pid": "P12341",
+     "title": "[蓝桥杯 2025 省 A/Python B 第二场] 消消乐",
+     "diff": 2
+    }
+   ]
   },
   "48": {
    "day": 48,
@@ -480,7 +1188,24 @@
    "pyb": "408 排序对比表必须默写；pyB 主要用 sorted 但要知道原理",
    "task": "1 张表：插入/希尔/冒泡/快排/堆排/归并/基数的时间、空间、稳定性；各写 1 遍快排和归并",
    "template": "sort2",
-   "is_test": false
+   "is_test": false,
+   "luogu": [
+    {
+     "pid": "P12366",
+     "title": "[蓝桥杯 2022 省 Python B] 数位排序",
+     "diff": 2
+    },
+    {
+     "pid": "P15433",
+     "title": "[蓝桥杯 2025 国 Python B] 灯塔",
+     "diff": 2
+    },
+    {
+     "pid": "P10910",
+     "title": "[蓝桥杯 2024 国 B] 最小字符串",
+     "diff": 2
+    }
+   ]
   },
   "49": {
    "day": 49,
@@ -490,7 +1215,19 @@
    "pyb": "限时 120 分钟：2023/2024 pyB 编程题精选 3 题",
    "task": "默写：BFS、并查集、前缀和、0-1 背包、二分答案、树状数组模板",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P12208",
+     "title": "[蓝桥杯 2023 国 Python B] 偶串",
+     "diff": 1
+    },
+    {
+     "pid": "P8732",
+     "title": "[蓝桥杯 2020 国 ABC] 答疑",
+     "diff": 2
+    }
+   ]
   },
   "50": {
    "day": 50,
@@ -500,7 +1237,49 @@
    "pyb": "限时 4 小时做 2024 十五届 python B 组省赛",
    "task": "先拿稳填空和会做的编程题；不会的写暴力拿部分分；记录每题耗时",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P10999",
+     "title": "[蓝桥杯 2024 省 Python B] 穿越时空之门",
+     "diff": 2
+    },
+    {
+     "pid": "P11000",
+     "title": "[蓝桥杯 2024 省 Python B] 数字串个数",
+     "diff": 2
+    },
+    {
+     "pid": "P11001",
+     "title": "[蓝桥杯 2024 省 Python B] 连连看",
+     "diff": 2
+    },
+    {
+     "pid": "P11002",
+     "title": "[蓝桥杯 2024 省 Python B] 神奇闹钟",
+     "diff": 2
+    },
+    {
+     "pid": "P11003",
+     "title": "[蓝桥杯 2024 省 Python B] 蓝桥村的真相",
+     "diff": 2
+    },
+    {
+     "pid": "P11004",
+     "title": "[蓝桥杯 2024 省 Python B] 魔法巡游",
+     "diff": 2
+    },
+    {
+     "pid": "P11005",
+     "title": "[蓝桥杯 2024 省 Python B] 缴纳过路费",
+     "diff": 3
+    },
+    {
+     "pid": "P11006",
+     "title": "[蓝桥杯 2024 省 Python B] 纯职业小组",
+     "diff": 3
+    }
+   ]
   },
   "51": {
    "day": 51,
@@ -510,7 +1289,49 @@
    "pyb": "逐题归类考点，补缺模板",
    "task": "把 2024 卷每道题对应到本计划的 Day 编号；错题重做 1 遍",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P10999",
+     "title": "[蓝桥杯 2024 省 Python B] 穿越时空之门",
+     "diff": 2
+    },
+    {
+     "pid": "P11000",
+     "title": "[蓝桥杯 2024 省 Python B] 数字串个数",
+     "diff": 2
+    },
+    {
+     "pid": "P11001",
+     "title": "[蓝桥杯 2024 省 Python B] 连连看",
+     "diff": 2
+    },
+    {
+     "pid": "P11002",
+     "title": "[蓝桥杯 2024 省 Python B] 神奇闹钟",
+     "diff": 2
+    },
+    {
+     "pid": "P11003",
+     "title": "[蓝桥杯 2024 省 Python B] 蓝桥村的真相",
+     "diff": 2
+    },
+    {
+     "pid": "P11004",
+     "title": "[蓝桥杯 2024 省 Python B] 魔法巡游",
+     "diff": 2
+    },
+    {
+     "pid": "P11005",
+     "title": "[蓝桥杯 2024 省 Python B] 缴纳过路费",
+     "diff": 3
+    },
+    {
+     "pid": "P11006",
+     "title": "[蓝桥杯 2024 省 Python B] 纯职业小组",
+     "diff": 3
+    }
+   ]
   },
   "52": {
    "day": 52,
@@ -520,7 +1341,49 @@
    "pyb": "限时 4 小时做 2025 十六届 python B 组省赛",
    "task": "重点练输入输出与边界；填空做完手算验证",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P12170",
+     "title": "[蓝桥杯 2025 省 Python B] 攻击次数",
+     "diff": 1
+    },
+    {
+     "pid": "P12171",
+     "title": "[蓝桥杯 2025 省 Python B] 最长字符串",
+     "diff": 2
+    },
+    {
+     "pid": "P12172",
+     "title": "[蓝桥杯 2025 省 Python B] LQ 图形",
+     "diff": 1
+    },
+    {
+     "pid": "P12173",
+     "title": "[蓝桥杯 2025 省 Python B] 最多次数",
+     "diff": 2
+    },
+    {
+     "pid": "P12174",
+     "title": "[蓝桥杯 2025 省 Python B] A · B Problem",
+     "diff": 3
+    },
+    {
+     "pid": "P12175",
+     "title": "[蓝桥杯 2025 省 Python B] 园艺",
+     "diff": 2
+    },
+    {
+     "pid": "P12176",
+     "title": "[蓝桥杯 2025 省 Python B] 书架还原",
+     "diff": 2
+    },
+    {
+     "pid": "P12177",
+     "title": "[蓝桥杯 2025 省 Python B] 异或和",
+     "diff": 3
+    }
+   ]
   },
   "53": {
    "day": 53,
@@ -530,7 +1393,49 @@
    "pyb": "逐题归类考点，二刷错题",
    "task": "重写卷中所有“看了解析才会”的模板；记录时间分配问题",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P12170",
+     "title": "[蓝桥杯 2025 省 Python B] 攻击次数",
+     "diff": 1
+    },
+    {
+     "pid": "P12171",
+     "title": "[蓝桥杯 2025 省 Python B] 最长字符串",
+     "diff": 2
+    },
+    {
+     "pid": "P12172",
+     "title": "[蓝桥杯 2025 省 Python B] LQ 图形",
+     "diff": 1
+    },
+    {
+     "pid": "P12173",
+     "title": "[蓝桥杯 2025 省 Python B] 最多次数",
+     "diff": 2
+    },
+    {
+     "pid": "P12174",
+     "title": "[蓝桥杯 2025 省 Python B] A · B Problem",
+     "diff": 3
+    },
+    {
+     "pid": "P12175",
+     "title": "[蓝桥杯 2025 省 Python B] 园艺",
+     "diff": 2
+    },
+    {
+     "pid": "P12176",
+     "title": "[蓝桥杯 2025 省 Python B] 书架还原",
+     "diff": 2
+    },
+    {
+     "pid": "P12177",
+     "title": "[蓝桥杯 2025 省 Python B] 异或和",
+     "diff": 3
+    }
+   ]
   },
   "54": {
    "day": 54,
@@ -540,7 +1445,39 @@
    "pyb": "限时 4 小时做 2026 十七届 python B 组省赛",
    "task": "按“先易后难、先填空后编程”的考场顺序完成",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P16262",
+     "title": "[蓝桥杯 2026 省 Python B 组] 定制展示盘",
+     "diff": 2
+    },
+    {
+     "pid": "P16263",
+     "title": "[蓝桥杯 2026 省 Python B 组] 密室逃脱开关谜题",
+     "diff": 5
+    },
+    {
+     "pid": "P16264",
+     "title": "[蓝桥杯 2026 省 Python B 组] 奇偶博弈",
+     "diff": 3
+    },
+    {
+     "pid": "P16265",
+     "title": "[蓝桥杯 2026 省 Python B 组] 蓝小圈",
+     "diff": 4
+    },
+    {
+     "pid": "P16266",
+     "title": "[蓝桥杯 2026 省 Python B 组] 星光共鸣",
+     "diff": 3
+    },
+    {
+     "pid": "P16267",
+     "title": "[蓝桥杯 2026 省 Python B 组] 位数求和",
+     "diff": 4
+    }
+   ]
   },
   "55": {
    "day": 55,
@@ -550,7 +1487,39 @@
    "pyb": "高频模板默写 + 错题本整理",
    "task": "闭卷默写：BFS/DFS、DSU、前缀和、二分答案、背包、拓扑、Dijkstra",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": [
+    {
+     "pid": "P16262",
+     "title": "[蓝桥杯 2026 省 Python B 组] 定制展示盘",
+     "diff": 2
+    },
+    {
+     "pid": "P16263",
+     "title": "[蓝桥杯 2026 省 Python B 组] 密室逃脱开关谜题",
+     "diff": 5
+    },
+    {
+     "pid": "P16264",
+     "title": "[蓝桥杯 2026 省 Python B 组] 奇偶博弈",
+     "diff": 3
+    },
+    {
+     "pid": "P16265",
+     "title": "[蓝桥杯 2026 省 Python B 组] 蓝小圈",
+     "diff": 4
+    },
+    {
+     "pid": "P16266",
+     "title": "[蓝桥杯 2026 省 Python B 组] 星光共鸣",
+     "diff": 3
+    },
+    {
+     "pid": "P16267",
+     "title": "[蓝桥杯 2026 省 Python B 组] 位数求和",
+     "diff": 4
+    }
+   ]
   },
   "56": {
    "day": 56,
@@ -560,7 +1529,8 @@
    "pyb": "30 道 408 数据结构选择题 + 全年错题归档",
    "task": "错题本按“知识点/错因”整理；写下第二轮计划（国赛/提高：图论、DP、线段树）",
    "template": "exam",
-   "is_test": true
+   "is_test": true,
+   "luogu": []
   }
  },
  "templates": {
@@ -640,5 +1610,14 @@
    "name": "日期处理",
    "code": "from datetime import date, timedelta\nd = date(2024, 1, 1)\nwhile d <= date(2024, 12, 31):\n    if d.month == 2 and d.day == 29: ...\n    d += timedelta(days=1)\n# 手写闰年：y % 400 == 0 or (y % 4 == 0 and y % 100 != 0)"
   }
+ },
+ "luogu_source": {
+  "updated_at": "2026-12-20",
+  "index_url": "https://www.luogu.com.cn/problem/list?keyword=%E8%93%9D%E6%A1%A5%E6%9D%AF",
+  "tag_provincial": "https://www.luogu.com.cn/problem/list?tag=363",
+  "tag_national": "https://www.luogu.com.cn/problem/list?tag=361",
+  "rule": "每日 luogu 为该日专题对应的蓝桥杯省赛/国赛 B 组（含 Python B 组）真题；套卷日/复盘日为整套省赛 Python B；空列表=该专题暂无合适 B 组真题，由模板自编示例题",
+  "problem_url": "https://www.luogu.com.cn/problem/{pid}",
+  "diff_scale": "1 入门 · 2 普及- · 3 普及/提高- · 4 普及+/提高 · 5 提高+/省选-"
  }
 }
