@@ -431,12 +431,23 @@ def validate(
 
     subjects = validate_registry(subjects_data, errors)
     next_day = validate_progress(progress, errors)
-    n_day = day_override if day_override is not None else next_day
-    learning_date = (START_DATE + dt.timedelta(days=n_day - 1)).isoformat()
     cursors = progress.get("cursors", {})
 
     raw_md = md_path.read_text(encoding="utf-8")
     no_code_md = strip_code_fences(raw_md)
+
+    # Day number: explicit --day wins; otherwise prefer the archive's own H1 title (Day N),
+    # because progress.json is updated to next_day = N+1 in the same commit that publishes Day N.
+    title_day_match = re.search(r"Day\s+(\d+)", raw_md.splitlines()[0]) if raw_md.splitlines() else None
+    if day_override is not None:
+        n_day = day_override
+    elif title_day_match:
+        n_day = int(title_day_match.group(1))
+    else:
+        n_day = next_day
+    learning_date = (START_DATE + dt.timedelta(days=n_day - 1)).isoformat()
+    # progress.json 已推进（next_day = N+1）时，cursors 是发布后的值；校验已发布存档需回退到生成时游标。
+    state_advanced = next_day > n_day
 
     # Disallowed syntax checks (scanned outside fenced code blocks)
     html_hits = RAW_HTML_RE.findall(no_code_md)
@@ -498,6 +509,8 @@ def validate(
         body = raw_md[start:end]
 
         c = int(cursors.get(sid, 0))
+        if state_advanced and c > 0:
+            c -= 1
         cycle = int(subj.get("cycle_days") or 0)
         unit_idx = (c % cycle) + 1 if cycle > 0 else c + 1
         ov = day_ov.get(sid, {})

@@ -53,7 +53,7 @@ def render_index_html(initial_day: dict) -> str:
     </div>
   </div>
   <script>window.__INITIAL_DAY__ = {payload};</script>
-  <script src="data/days.js"></script>
+  <script>if (location.protocol === "file:") document.write('<script src="data/days.js"><\\/script>');</script>
   <script src="assets/app.js"></script>
 </body>
 </html>

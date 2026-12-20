@@ -589,14 +589,18 @@
         !!window.__MUSE_DAYS__ && typeof window.__MUSE_DAYS__ === "object";
       if (!hasOfflineIndex) {
         try {
-          const res = await fetch(`data/${reqDate}.json`, { cache: "no-store" });
-          if (res.ok) {
-            hydrate(await res.json());
-            return;
-          }
-          if (res.status === 404) {
-            renderNotFound(reqDate, "未找到该日期的学习包");
-            return;
+          // Check the manifest first so an unknown date never triggers a 404 request.
+          const mRes = await fetch("data/manifest.json", { cache: "no-store" });
+          if (mRes.ok) {
+            const manifest = await mRes.json();
+            const dates = Array.isArray(manifest.dates) ? manifest.dates : [];
+            if (dates.includes(reqDate)) {
+              const res = await fetch(`data/${reqDate}.json`, { cache: "no-store" });
+              if (res.ok) {
+                hydrate(await res.json());
+                return;
+              }
+            }
           }
         } catch {
           // fall through to not-found hint
