@@ -1,0 +1,15 @@
+# 本地临时/环境文件
+.env
+.env.*
+*.local
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 绝不提交任何凭证
+*.pem
+*.key
+*credentials*
+*secret*
