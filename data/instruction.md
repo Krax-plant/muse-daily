@@ -156,6 +156,8 @@
 存档：site/archive/{today}.md
 ```
 
+- **占位符必须替换**：回复里所有 `{today}`、`{N}`、`{m}`、`{learning_date}` 等占位符都要换成实际值，尤其是网页链接里绝不能原样输出 `?date={today}`（否则页面会报「日期格式无效」）。
+
 - 各科校验写法：英语 `英语 {X} 词（400–600）/词覆盖 {x}/{x}`；蓝桥杯 `蓝桥杯 day={idx} is_test={true/false}`；数学 `数学 {learning_date} 已命中`；custom `{name} 第 {i} 讲 已生成`（或 `已学完`/`今日无安排`）；被 replace 的加后缀 `（override=replace）`；被 skip 的科目与未开课科目不出现在校验行。
 - 顺延后发布（`learning_date != today`）：在上面基础上多一行 `学习日：{learning_date}（按进度顺延）`。
 - 已存在时：`今日已发布过，本次跳过重写` + 同样的链接与校验。

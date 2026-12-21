@@ -598,7 +598,12 @@
 
   async function init() {
     const params = new URLSearchParams(window.location.search);
-    const reqDate = params.get("date");
+    let reqDate = params.get("date");
+
+    // 未替换的模板占位符（如 ?date={today}）：按未指定日期处理，回落最新一天
+    if (reqDate && /^\{\s*[A-Za-z0-9_]+\s*\}$/.test(reqDate.trim())) {
+      reqDate = null;
+    }
 
     if (reqDate) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(reqDate)) {
