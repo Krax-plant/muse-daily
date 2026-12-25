@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updated_at":  "2026-12-20T20:02:00+08:00",
+    "updated_at":  "2026-12-25T21:40:12+08:00",
     "subjects":  [
                      {
                          "id":  "english",
@@ -23,7 +23,7 @@
                          "heading":  "编程",
                          "intro":  "Python B 组 × 数据结构每日一题",
                          "order":  2,
-                         "status":  "active",
+                         "status":  "paused",
                          "start_date":  "2026-12-20",
                          "kind":  "lanqiao",
                          "progress":  "day_index",
