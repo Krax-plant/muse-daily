@@ -1,10 +1,10 @@
 {
-  "next_day": 6,
+  "next_day": 7,
   "paused_until": null,
   "cursors": {
-    "english": 5,
-    "lanqiao": 5,
+    "english": 6,
+    "lanqiao": 6,
     "math": 0
   },
-  "updated_at": "2026-12-24T09:58:54+08:00"
+  "updated_at": "2026-12-25T10:01:05+08:00"
 }
